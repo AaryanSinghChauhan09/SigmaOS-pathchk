@@ -1,0 +1,22 @@
+[component]
+name = "SigmaOS-pathchk"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "pathchk(1)-compatible file name validity checker"
+upstream = []
+
+[contract]
+provides = ["pathchk"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "integration tests; byte-identical vs GNU arch"
+next_milestone = "Maintained"
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
