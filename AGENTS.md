@@ -27,3 +27,7 @@ cargo fmt --check
   (-p), extra portability (-P/--portability), component/path length
   limits via pathconf, lstat searchability checks, and gnulib-style
   quotearg diagnostics (quotef/quoteaf/locale styles).
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-pathchk-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
