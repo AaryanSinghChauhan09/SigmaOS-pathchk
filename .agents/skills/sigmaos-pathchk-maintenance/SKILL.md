@@ -1,6 +1,6 @@
 ---
 name: sigmaos-pathchk-maintenance
-description: Maintain SigmaOS-pathchk (sigmaos): pathchk(1)-compatible file name validity checker
+description: "Maintain SigmaOS-pathchk (sigmaos): pathchk(1)-compatible file name validity checker"
 ---
 
 # SigmaOS-pathchk Maintenance & Parity Skill
