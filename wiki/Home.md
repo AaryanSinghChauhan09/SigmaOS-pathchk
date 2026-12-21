@@ -4,7 +4,7 @@ pathchk(1)-compatible file name validity checker
 
 ## Overview
 
-`SigmaOS-pathchk` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-pathchk` — pathchk(1)-compatible file name validity checker. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
