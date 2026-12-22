@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS pathchk — check whether file names are valid or portable"
+description = "pathchk(1)-compatible file name validity checker"
 license = "GPL-3.0-or-later"
 publish = false
 
