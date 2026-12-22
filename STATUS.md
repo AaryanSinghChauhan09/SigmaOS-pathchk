@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  pathchk
+- Provides:  `pathchk`
 - Depends on:
 - Interconnect hook: `tools-sigmaos.sh`
 
